@@ -4,3 +4,4 @@
 2024-07-11 18:11:38 - fix: typo in README
 2024-07-15 18:37:51 - feat: add logging support
 2024-07-19 12:24:36 - fix: typo in README
+2024-07-24 16:02:20 - fix: handle empty input gracefully
