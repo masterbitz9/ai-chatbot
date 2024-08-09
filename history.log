@@ -7,3 +7,4 @@
 2024-07-24 16:02:20 - fix: handle empty input gracefully
 2024-07-30 19:35:05 - feat: support user sessions
 2024-08-02 19:08:02 - chore: update requirements.txt
+2024-08-08 20:58:22 - refactor: optimize message handling
