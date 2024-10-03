@@ -16,3 +16,4 @@
 2024-09-15 11:33:27 - test: add unit tests for nlp module
 2024-09-20 19:33:10 - refactor: clean up utils
 2024-09-26 19:04:06 - refactor: optimize message handling
+2024-10-03 14:57:00 - docs: add installation guide
