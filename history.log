@@ -24,3 +24,4 @@
 2024-10-26 12:25:29 - chore: update dependencies
 2024-10-31 18:50:09 - refactor: optimize message handling
 2024-11-06 17:01:07 - fix: handle empty input gracefully
+2024-11-10 19:49:59 - test: add unit tests for nlp module
