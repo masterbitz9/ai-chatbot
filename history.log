@@ -35,3 +35,4 @@
 2024-12-20 20:41:09 - test: extend test coverage
 2024-12-24 14:03:28 - feat: add logging support
 2024-12-30 09:24:36 - feat: add logging support
+2025-01-06 18:15:22 - fix: handle empty input gracefully
