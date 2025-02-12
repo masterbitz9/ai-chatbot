@@ -43,3 +43,4 @@
 2025-01-28 19:29:16 - refactor: optimize message handling
 2025-02-02 20:57:33 - feat: improve training pipeline
 2025-02-06 09:56:33 - fix: typo in README
+2025-02-12 10:17:45 - fix: update response parser
