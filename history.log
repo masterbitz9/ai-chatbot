@@ -49,3 +49,4 @@
 2025-02-26 13:29:14 - refactor: clean up utils
 2025-03-04 15:09:13 - test: extend test coverage
 2025-03-08 19:56:29 - feat: improve training pipeline
+2025-03-15 20:52:11 - feat: add logging support
