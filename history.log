@@ -52,3 +52,4 @@
 2025-03-15 20:52:11 - feat: add logging support
 2025-03-18 18:29:55 - chore: update dependencies
 2025-03-24 19:55:01 - chore: update dependencies
+2025-03-28 18:39:16 - test: add unit tests for nlp module
