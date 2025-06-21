@@ -69,3 +69,4 @@
 2025-06-09 10:13:39 - chore: update requirements.txt
 2025-06-12 18:51:04 - feat: add initial chatbot model
 2025-06-16 09:26:37 - test: extend test coverage
+2025-06-21 12:24:42 - fix: update response parser
