@@ -76,3 +76,4 @@
 2025-07-13 18:48:45 - chore: update dependencies
 2025-07-20 14:47:12 - chore: update requirements.txt
 2025-07-23 19:40:21 - test: add unit tests for nlp module
+2025-07-27 10:55:20 - feat: improve training pipeline
