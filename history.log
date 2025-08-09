@@ -78,3 +78,4 @@
 2025-07-23 19:40:21 - test: add unit tests for nlp module
 2025-07-27 10:55:20 - feat: improve training pipeline
 2025-08-03 13:22:14 - test: extend test coverage
+2025-08-08 20:48:18 - docs: add installation guide
