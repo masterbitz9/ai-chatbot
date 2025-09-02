@@ -83,3 +83,4 @@
 2025-08-17 10:33:13 - chore: update requirements.txt
 2025-08-24 19:23:46 - docs: update usage examples
 2025-08-29 12:42:58 - fix: handle empty input gracefully
+2025-09-02 10:50:40 - feat: add logging support
